@@ -187,7 +187,7 @@ footer a{color:var(--brand)}
 <body>
 
 <header id="hdr">
-  <div><div class="hdr-name">Achefabroad</div><div class="hdr-sub">Tokyo · Tour 4 · v11</div></div>
+  <div><div class="hdr-name">Achefabroad</div><div class="hdr-sub">Tokyo · Tour 4 · v12</div></div>
   <div><div id="clock">--:--</div><div id="trip-lbl">Loading…</div></div>
 </header>
 
@@ -300,20 +300,16 @@ var DAYS = [
      desc:'A Ginza sushi counter with a devoted following for its warm hospitality and outstanding Edomae technique. The rice is seasoned with red vinegar, the fish sourced and aged with care, and the rhythm at the counter unhurried and generous. A superb first omakase of the week.',
      note:'No fragrance at the counter.'}
   ]},
-  {id:3,date:'2026-12-01',name:'Tuesday 1 December',sub:'Tonkatsu Kenshin · Hiyama or KOMON',
-   intro:'Tonight there is a choice of dinner: sukiyaki at Hiyama or kaiseki at KOMON. Please tell us which you prefer, in person or on the group chat, so we can confirm numbers with the restaurants.',
+  {id:3,date:'2026-12-01',name:'Tuesday 1 December',sub:'Tonkatsu Kenshin · KOMON',
+   intro:'Tonkatsu for lunch in Kagurazaka, then the whole group dines at KOMON in Ginza for the seasonal snow crab course.',
    stops:[
-    {time:'12:00',name:'Tonkatsu Kenshin',type:'Lunch',stars:0,
+    {time:'12:30 / 13:00',name:'Tonkatsu Kenshin',type:'Lunch',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Kenshin&query_place_id=ChIJLbzE-cuNGGARQRJYDZLuGdk',
      desc:'One of Tokyo\'s finest expressions of the beloved panko-breaded pork cutlet. Premium pork, breadcrumbs fried in carefully maintained oil at the precise temperature — the result is a crust of extraordinary lightness encasing meat of real depth and flavour. Served with hand-ground sesame, miso soup and rice, this is comfort food elevated to something quietly extraordinary.',
-     note:null},
-    {time:'19:00',name:'Sukiyaki Hiyama',type:'Dinner option · Sukiyaki',stars:0,
-     url:'https://www.google.com/maps/search/?api=1&query=Hiyama%20Sukiyaki%20Kappo&query_place_id=ChIJiduS1U-JGGARr0XI-XOSodw',
-     desc:'After Nakahara\'s beef over binchotan, Hiyama offers another way to appreciate wagyu. The butcher shop opened in 1912 and still trades downstairs. Upstairs, in a private dining room, an attendant cooks thin slices of Japanese Black beef in the house warishita, a sweet, savoury blend of soy sauce, sugar and sake. Senju leeks and grilled tofu made in Ningyōchō share the pan. Dip each slice in beaten egg for a silky finish.',
-     note:null},
-    {time:'Evening',name:'KOMON',type:'Dinner option · Kaiseki',stars:0,
+     note:'Two seatings: 12:30 (6 guests) and 13:00 (4 guests). Tomoko will confirm which one you are in, and has your choice of cut from the poll.'},
+    {time:'Evening',name:'KOMON',type:'Dinner · Kaiseki',stars:0,
      url:'https://maps.app.goo.gl/mWSnVrmUFabzbTwo8',
-     desc:'Chef Kotaro Asakura began with a sake izakaya in Kugayama. At KOMON, his cooking still reflects his long friendship with the brewer of Jikon, the sake that inspires many of his dishes. One signature wraps grilled Kagoshima eel with cucumber and fragrant kinome leaves, finished with a sauce made from the eel bones. His 1,500-bottle wine cellar leans towards Burgundy, alongside an extensive Champagne collection.',
+     desc:'Chef Kotaro Asakura began with a sake izakaya in Kugayama. At KOMON, his cooking still reflects his long friendship with the brewer of Jikon, the sake that inspires many of his dishes. One signature wraps grilled Kagoshima eel with cucumber and fragrant kinome leaves, finished with a sauce made from the eel bones. His 1,500-bottle wine cellar leans towards Burgundy, alongside an extensive Champagne collection. For our group, KOMON is serving its seasonal snow crab course, with both zuwaigani (male snow crab) and seikogani, the smaller female crab prized for its roe.',
      note:null}
   ]},
   {id:4,date:'2026-12-02',name:'Wednesday 2 December',sub:'Shizuoka · Naruse',
@@ -327,9 +323,10 @@ var DAYS = [
      url:'https://www.google.com/maps/search/?api=1&query=Naruse&query_place_id=ChIJR6zXMR1KGmARmn-EMSG7t7Q',
      desc:'The reason for today\'s journey: a celebrated tempura counter in Shizuoka, cooking with the region\'s exceptional seafood and produce. Each piece — seasonal vegetables, prawns, delicate white fish — is fried to order in a batter so light it barely seems there, and served the moment it leaves the oil.',
      note:'No fragrance at the counter.'},
-    {time:'Evening',name:'Izakaya in Kagurazaka',type:'Optional Dinner · Izakaya',stars:0,nomap:true,
-     desc:'For those who still have the energy and room for dinner, we\'d be delighted to take you to a neighbourhood izakaya in Kagurazaka. The owner, a former executive at a large company, takes real care in choosing his ingredients and cooking them well. It\'s a relaxed spot with an excellent sake selection.',
-     note:'Please let us know if you\'d like to join, so we can confirm numbers.'}
+    {time:'Evening',name:'Noie',type:'Optional Dinner · Izakaya',stars:0,
+     url:'https://www.google.com/maps/search/?api=1&query=Noie%20Kagurazaka&query_place_id=ChIJ1Simj7CNGGARLUooh5_wFTY',
+     desc:'For those who still have the energy and room for dinner, we\'d be delighted to take you to Noie (のいえ), a neighbourhood izakaya in Kagurazaka. The owner, a former executive at a large company, takes real care in choosing his ingredients and cooking them well. It\'s a relaxed spot with an excellent sake selection.',
+     note:'Optional. If you haven\'t already voted in the group poll, let Neil or Tomoko know if you\'d like to join.'}
   ]},
   {id:5,date:'2026-12-03',name:'Thursday 3 December',sub:'Fish Market · Menya Inoichi · Torichatarou',
    intro:'An early start for those who want to see Tokyo\'s seafood trade in action.',
@@ -449,8 +446,8 @@ var JA_DIR = {
   'Sushi Arai':{ name:'鮨 あらい', en:'Sushi Arai', addr:'〒104-0061 東京都中央区銀座8-10-2 ルアンビル 地下1F', tel:'+81362645855', pid:'ChIJOTwf1ueLGGAR8t0EkQWReM0' },
   'Toyosu Fish Market':{ name:'ゆりかもめ 市場前駅', en:'Shijō-mae Station (Yurikamome)', addr:'〒135-0061 東京都江東区豊洲6丁目', tel:'' },
   'Tonkatsu Kenshin':{ name:'とんかつ憲進', en:'Tonkatsu Kenshin', addr:'〒162-0825 東京都新宿区神楽坂3-1-23 Ami神楽坂2階', tel:'+81368269862', pid:'ChIJLbzE-cuNGGARQRJYDZLuGdk' },
+  'Noie':{ name:'のいえ', en:'Noie', addr:'〒162-0825 東京都新宿区神楽坂6-23', tel:'+81367700634', pid:'ChIJ1Simj7CNGGARLUooh5_wFTY' },
   'KOMON':{ name:'銀座 鼓門', en:'Ginza Komon', addr:'〒104-0061 東京都中央区銀座7-6-4 GINZA7ビル 9階', tel:'+81359628712', pid:'ChIJa6e_Yp-LGGARSysktrmwUWY' },
-  'Sukiyaki Hiyama':{ name:'すき焼 割烹 日山', en:'Sukiyaki Hiyama', addr:'〒103-0013 東京都中央区日本橋人形町2-5-1', tel:'+81336662901', pid:'ChIJiduS1U-JGGARr0XI-XOSodw' },
   'Train to Shizuoka':{ name:'東京駅', en:'Tokyo Station', addr:'〒100-0005 東京都千代田区丸の内1丁目9', tel:'', pid:'ChIJC3Cf2PuLGGAROO00ukl8JwA' },
   'Naruse':{ name:'成生', en:'Tempura Naruse', addr:'〒420-0861 静岡県静岡市葵区丸山町12-2', tel:'+81542957791', pid:'ChIJR6zXMR1KGmARmn-EMSG7t7Q' },
   'Menya Inoichi':{ name:'麺屋 猪一 神楽坂', en:'Menya Inoichi Kagurazaka', addr:'〒162-0825 東京都新宿区神楽坂3-6-46', tel:'+81355793850', pid:'ChIJFxB9UQCNGGARkH9QMEPu99Q' },
@@ -465,8 +462,8 @@ var PLACE_IDS = {
   "Nakahara":["Sumibi Yakiniku Nakahara", "ChIJmVnECGGMGGARtOVsV8yziLo"],
   "Sushi Arai":["Sushi Arai", "ChIJOTwf1ueLGGAR8t0EkQWReM0"],
   "Tonkatsu Kenshin":["Tonkatsu Kenshin", "ChIJLbzE-cuNGGARQRJYDZLuGdk"],
+  "Noie":["Noie", "ChIJ1Simj7CNGGARLUooh5_wFTY"],
   "KOMON":["Ginza Komon", "ChIJa6e_Yp-LGGARSysktrmwUWY"],
-  "Sukiyaki Hiyama":["Hiyama Sukiyaki Kappo", "ChIJiduS1U-JGGARr0XI-XOSodw"],
   "Train to Shizuoka":["Tokyo Station", "ChIJC3Cf2PuLGGAROO00ukl8JwA"],
   "Naruse":["Naruse", "ChIJR6zXMR1KGmARmn-EMSG7t7Q"],
   "Menya Inoichi":["Menya Inoichi Kagurazaka", "ChIJFxB9UQCNGGARkH9QMEPu99Q"],

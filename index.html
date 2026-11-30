@@ -187,7 +187,7 @@ footer a{color:var(--brand)}
 <body>
 
 <header id="hdr">
-  <div><div class="hdr-name">Achefabroad</div><div class="hdr-sub">Tokyo · Tour 4 · v9</div></div>
+  <div><div class="hdr-name">Achefabroad</div><div class="hdr-sub">Tokyo · Tour 4 · v10</div></div>
   <div><div id="clock">--:--</div><div id="trip-lbl">Loading…</div></div>
 </header>
 
@@ -239,7 +239,7 @@ footer a{color:var(--brand)}
     <div class="uhead">🗺 Quick Navigation</div>
     <div class="ubody">
       <div class="llist">
-        <a href="https://www.google.com/maps/search/?api=1&query=Toyosu%20Market&query_place_id=ChIJW4-7z_iJGGAR3DNQUg6tv9Y" target="_blank" class="li">🐟 Toyosu Fish Market (Day 3)</a>
+        <a href="https://maps.app.goo.gl/oBgSrCgsyqh9yNBE6" target="_blank" class="li">🐟 Fish market meeting point — Lawson, Shijō-mae (Day 5, 07:15)</a>
         <a href="https://www.google.com/maps/search/?api=1&query=Tokyo%20Station&query_place_id=ChIJC3Cf2PuLGGAROO00ukl8JwA" target="_blank" class="li">🚄 Tokyo Station — Shinkansen (Day 4)</a>
         <a href="https://www.google.com/maps/search/?api=1&query=Haneda%20Airport&query_place_id=ChIJ45IxpAtkGGAR3_hG0anDMg0" target="_blank" class="li">✈️ Haneda Airport (HND)</a>
         <a href="https://www.uber.com/global/en/cities/tokyo/" target="_blank" class="li">🚕 Uber Tokyo</a>
@@ -300,24 +300,24 @@ var DAYS = [
      desc:'A Ginza sushi counter with a devoted following for its warm hospitality and outstanding Edomae technique. The rice is seasoned with red vinegar, the fish sourced and aged with care, and the rhythm at the counter unhurried and generous. A superb first omakase of the week.',
      note:'No fragrance at the counter.'}
   ]},
-  {id:3,date:'2026-12-01',name:'Tuesday 1 December',sub:'Fish Market · Tonkatsu Kenshin · Sukiyaki Hiyama',
-   intro:'An early start for those who want to see Tokyo\'s seafood trade in action.',
+  {id:3,date:'2026-12-01',name:'Tuesday 1 December',sub:'Tonkatsu Kenshin · Hiyama or KOMON',
+   intro:'Tonight there is a choice of dinner: sukiyaki at Hiyama or kaiseki at KOMON. Please tell us which you prefer, in person or on the group chat, so we can confirm numbers with the restaurants.',
    stops:[
-    {time:'07:15',name:'Toyosu Fish Market',type:'Morning Visit',stars:0,
-     url:'https://www.google.com/maps/search/?api=1&query=Toyosu%20Market&query_place_id=ChIJW4-7z_iJGGAR3DNQUg6tv9Y',
-     desc:'The successor to the legendary Tsukiji inner market and the beating heart of Japan\'s seafood trade. See the scale of the operation where many of the week\'s finest fish begin their journey to Tokyo\'s counters. Comfortable shoes recommended.',
-     note:null},
     {time:'12:00',name:'Tonkatsu Kenshin',type:'Lunch',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Tonkatsu%20Kenshin&query_place_id=ChIJLbzE-cuNGGARQRJYDZLuGdk',
      desc:'One of Tokyo\'s finest expressions of the beloved panko-breaded pork cutlet. Premium pork, breadcrumbs fried in carefully maintained oil at the precise temperature — the result is a crust of extraordinary lightness encasing meat of real depth and flavour. Served with hand-ground sesame, miso soup and rice, this is comfort food elevated to something quietly extraordinary.',
      note:null},
-    {time:'19:00',name:'Sukiyaki Hiyama',type:'Dinner · Sukiyaki',stars:0,
+    {time:'19:00',name:'Sukiyaki Hiyama',type:'Dinner option · Sukiyaki',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Hiyama%20Sukiyaki%20Kappo&query_place_id=ChIJiduS1U-JGGARr0XI-XOSodw',
-     desc:'Hiyama is one of Tokyo\'s most storied beef purveyors. Thinly sliced wagyu is simmered at the table in soy, mirin and sugar, then lifted through a silken raw egg. Convivial by nature, deeply satisfying in every sense — and a perfect dinner for a group.',
+     desc:'After Nakahara\'s beef over binchotan, Hiyama offers another way to appreciate wagyu. The butcher shop opened in 1912 and still trades downstairs. Upstairs, in a private dining room, an attendant cooks thin slices of Japanese Black beef in the house warishita, a sweet, savoury blend of soy sauce, sugar and sake. Senju leeks and grilled tofu made in Ningyōchō share the pan. Dip each slice in beaten egg for a silky finish.',
+     note:null},
+    {time:'Evening',name:'KOMON',type:'Dinner option · Kaiseki',stars:0,
+     url:'https://www.google.com/maps/search/?api=1&query=Ginza%20Komon&query_place_id=ChIJa6e_Yp-LGGARSysktrmwUWY',
+     desc:'Chef Kotaro Asakura began with a sake izakaya in Kugayama. At KOMON, his cooking still reflects his long friendship with the brewer of Jikon, the sake that inspires many of his dishes. One signature wraps grilled Kagoshima eel with cucumber and fragrant kinome leaves, finished with a sauce made from the eel bones. His 1,500-bottle wine cellar leans towards Burgundy, alongside an extensive Champagne collection.',
      note:null}
   ]},
   {id:4,date:'2026-12-02',name:'Wednesday 2 December',sub:'Shizuoka · Naruse',
-   intro:'Today the group takes the train to Shizuoka. Your hosts will share exact meeting time and platform details beforehand. The evening back in Tokyo is free.',
+   intro:'Today the group takes the train to Shizuoka. Your hosts will share exact meeting time and platform details beforehand. We\'ve kept the evening free after lunch so everyone can have a break, with an optional izakaya dinner for those who still have the energy.',
    stops:[
     {time:'Morning',name:'Train to Shizuoka',type:'Excursion',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Tokyo%20Station&query_place_id=ChIJC3Cf2PuLGGAROO00ukl8JwA',
@@ -326,11 +326,18 @@ var DAYS = [
     {time:'12:30',name:'Naruse',type:'Lunch · Tempura',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Naruse&query_place_id=ChIJR6zXMR1KGmARmn-EMSG7t7Q',
      desc:'The reason for today\'s journey: a celebrated tempura counter in Shizuoka, cooking with the region\'s exceptional seafood and produce. Each piece — seasonal vegetables, prawns, delicate white fish — is fried to order in a batter so light it barely seems there, and served the moment it leaves the oil.',
-     note:'No fragrance at the counter.'}
+     note:'No fragrance at the counter.'},
+    {time:'Evening',name:'Izakaya in Kagurazaka',type:'Optional Dinner · Izakaya',stars:0,nomap:true,
+     desc:'For those who still have the energy and room for dinner, we\'d be delighted to take you to a neighbourhood izakaya in Kagurazaka. The owner, a former executive at a large company, takes real care in choosing his ingredients and cooking them well. It\'s a relaxed spot with an excellent sake selection.',
+     note:'Please let us know if you\'d like to join, so we can confirm numbers.'}
   ]},
-  {id:5,date:'2026-12-03',name:'Thursday 3 December',sub:'Menya Inoichi · Torichatarou',
-   intro:null,
+  {id:5,date:'2026-12-03',name:'Thursday 3 December',sub:'Fish Market · Menya Inoichi · Torichatarou',
+   intro:'An early start for those who want to see Tokyo\'s seafood trade in action.',
    stops:[
+    {time:'07:15',name:'Toyosu Fish Market',type:'Morning Visit',stars:0,
+     url:'https://maps.app.goo.gl/oBgSrCgsyqh9yNBE6',
+     desc:'The successor to the legendary Tsukiji inner market and the beating heart of Japan\'s seafood trade. See the scale of the operation where many of the week\'s finest fish begin their journey to Tokyo\'s counters. Comfortable shoes recommended.',
+     note:'Meeting point: Lawson near Shijō-mae Station (Yurikamome line) by 07:15, so we can set off together. Tap Map for the exact spot.'},
     {time:'11:30',name:'Menya Inoichi',type:'Lunch · Dashi Ramen',stars:0,
      url:'https://www.google.com/maps/search/?api=1&query=Menya%20Inoichi%20Kagurazaka&query_place_id=ChIJFxB9UQCNGGARkH9QMEPu99Q',
      desc:'One of Kyoto\'s most famous ramen shops, now in Tokyo. Menya Inoichi opened in 2013 as a tiny twelve-seat counter in Teramachi, Kyoto, and has been in the Michelin Guide\'s Bib Gourmand for nine consecutive years. This fifteen-seat Kagurazaka counter, its first outside Kyoto, opened in August 2026. The speciality is dashi soba: a clear, refined broth built on seafood dashi in the Kyoto manner, seasoned with white or black soy sauce, with toppings such as seared chashu or seared wagyu. A light, elegant counterpoint to the richer meals of the week.',
@@ -440,8 +447,9 @@ var JA_DIR = {
   'Abajo':{ name:'Abajo（アバッホ）', en:'Abajo', addr:'〒102-0085 東京都千代田区六番町4-3 地下1階', tel:'+81353571933', pid:'ChIJp1fKmUiNGGARfLfkF4w6zq0' },
   'Nakahara':{ name:'炭火焼肉 なかはら', en:'Sumibi Yakiniku Nakahara', addr:'〒102-0085 東京都千代田区六番町4-3 GEMS市ヶ谷 9F', tel:'+815032042987', pid:'ChIJmVnECGGMGGARtOVsV8yziLo' },
   'Sushi Arai':{ name:'鮨 あらい', en:'Sushi Arai', addr:'〒104-0061 東京都中央区銀座8-10-2 ルアンビル 地下1F', tel:'+81362645855', pid:'ChIJOTwf1ueLGGAR8t0EkQWReM0' },
-  'Toyosu Fish Market':{ name:'豊洲市場', en:'Toyosu Market', addr:'〒135-0061 東京都江東区豊洲6-6-1', tel:'+81335208205', pid:'ChIJW4-7z_iJGGAR3DNQUg6tv9Y' },
+  'Toyosu Fish Market':{ name:'ゆりかもめ 市場前駅', en:'Shijō-mae Station (Yurikamome)', addr:'〒135-0061 東京都江東区豊洲6丁目', tel:'' },
   'Tonkatsu Kenshin':{ name:'とんかつ憲進', en:'Tonkatsu Kenshin', addr:'〒162-0825 東京都新宿区神楽坂3-1-23 Ami神楽坂2階', tel:'+81368269862', pid:'ChIJLbzE-cuNGGARQRJYDZLuGdk' },
+  'KOMON':{ name:'銀座 鼓門', en:'Ginza Komon', addr:'〒104-0061 東京都中央区銀座7-6-4 GINZA7ビル 9階', tel:'+81359628712', pid:'ChIJa6e_Yp-LGGARSysktrmwUWY' },
   'Sukiyaki Hiyama':{ name:'すき焼 割烹 日山', en:'Sukiyaki Hiyama', addr:'〒103-0013 東京都中央区日本橋人形町2-5-1', tel:'+81336662901', pid:'ChIJiduS1U-JGGARr0XI-XOSodw' },
   'Train to Shizuoka':{ name:'東京駅', en:'Tokyo Station', addr:'〒100-0005 東京都千代田区丸の内1丁目9', tel:'', pid:'ChIJC3Cf2PuLGGAROO00ukl8JwA' },
   'Naruse':{ name:'成生', en:'Tempura Naruse', addr:'〒420-0861 静岡県静岡市葵区丸山町12-2', tel:'+81542957791', pid:'ChIJR6zXMR1KGmARmn-EMSG7t7Q' },
@@ -456,8 +464,8 @@ var PLACE_IDS = {
   "Abajo":["Abajo", "ChIJp1fKmUiNGGARfLfkF4w6zq0"],
   "Nakahara":["Sumibi Yakiniku Nakahara", "ChIJmVnECGGMGGARtOVsV8yziLo"],
   "Sushi Arai":["Sushi Arai", "ChIJOTwf1ueLGGAR8t0EkQWReM0"],
-  "Toyosu Fish Market":["Toyosu Market", "ChIJW4-7z_iJGGAR3DNQUg6tv9Y"],
   "Tonkatsu Kenshin":["Tonkatsu Kenshin", "ChIJLbzE-cuNGGARQRJYDZLuGdk"],
+  "KOMON":["Ginza Komon", "ChIJa6e_Yp-LGGARSysktrmwUWY"],
   "Sukiyaki Hiyama":["Hiyama Sukiyaki Kappo", "ChIJiduS1U-JGGARr0XI-XOSodw"],
   "Train to Shizuoka":["Tokyo Station", "ChIJC3Cf2PuLGGAROO00ukl8JwA"],
   "Naruse":["Naruse", "ChIJR6zXMR1KGmARmn-EMSG7t7Q"],
@@ -491,12 +499,12 @@ function renderStop(s){
     +starsHTML(s.stars)
     +'<div class="s-desc">'+s.desc+'</div>'
     +(s.note?'<div class="s-note">'+s.note+'</div>':'')
-    +'<div class="s-acts">'
+    +(s.nomap?'':'<div class="s-acts">'
     +'<a href="'+gm(s)+'" target="_blank" rel="noopener" class="btn btn-f">📍 Map</a>'
     +'<a href="'+nav(s)+'" target="_blank" rel="noopener" class="btn btn-o">🧭 Navigate</a>'
     +(JA_DIR[s.name]?'<button type="button" class="btn btn-o tx-btn" onclick="showTaxi(this.dataset.n)" data-n="'+s.name+'" aria-label="Show the address in Japanese to a taxi driver">🚕 Taxi</button>':'')
     +'<button class="btn btn-o" onclick="copyAddr(this.dataset.n,this)" data-n="'+s.name+'">📋 Copy</button>'
-    +'</div></div>';
+    +'</div>')+'</div>';
 }
 
 function renderDay(day){
